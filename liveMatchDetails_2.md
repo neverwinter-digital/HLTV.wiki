@@ -1,0 +1,136 @@
+{
+   "team1":{
+      "name":"Virtual Genesis",
+      "id":8205
+   },
+   "team2":{
+      "name":"Karnal",
+      "id":8599
+   },
+   "date":1512186600000,
+   "format":"Best of 1 (LAN)",
+   "additionalInfo":"* Group B",
+   "event":{
+      "name":"WESG 2017 Malaysia LAN",
+      "id":3351
+   },
+   "maps":[
+      {
+         "name":"cbl",
+         "result":"11:16 (2:13; 9:3)",
+         "first_left":"ct",
+         "t_first":"13",
+         "ct_first":"2",
+         "t_second":"9",
+         "ct_second":"3"
+      }
+   ],
+   "players":{
+      "team1":[
+         {
+            "name":"risk",
+            "id":14906
+         },
+         {
+            "name":"Max",
+            "id":15535
+         },
+         {
+            "name":"formlesS",
+            "id":15932
+         },
+         {
+            "name":"Taymore",
+            "id":14905
+         },
+         {
+            "name":"Castle",
+            "id":11811
+         }
+      ],
+      "team2":[
+         {
+            "name":"ronne",
+            "id":4133
+         },
+         {
+            "name":"ims",
+            "id":8948
+         },
+         {
+            "name":"seqmyztery",
+            "id":15931
+         },
+         {
+            "name":"Subbey",
+            "id":15269
+         },
+         {
+            "name":"hiqa1",
+            "id":15930
+         }
+      ]
+   },
+   "streams":[
+
+   ],
+   "live":true,
+   "hasScorebot":true,
+   "highlightedPlayer":{
+      "name":"hiqa1",
+      "id":15930
+   },
+   "vetoes":[
+      {
+         "team":{
+            "name":"Karnal",
+            "id":8599
+         },
+         "map":"mrg",
+         "type":"removed"
+      },
+      {
+         "team":{
+            "name":"Virtual Genesis",
+            "id":8205
+         },
+         "map":"nuke",
+         "type":"removed"
+      },
+      {
+         "team":{
+            "name":"Karnal",
+            "id":8599
+         },
+         "map":"inf",
+         "type":"removed"
+      },
+      {
+         "team":{
+            "name":"Virtual Genesis",
+            "id":8205
+         },
+         "map":"cch",
+         "type":"removed"
+      },
+      {
+         "team":{
+            "name":"Karnal",
+            "id":8599
+         },
+         "map":"trn",
+         "type":"removed"
+      },
+      {
+         "team":{
+            "name":"Virtual Genesis",
+            "id":8205
+         },
+         "map":"ovp",
+         "type":"removed"
+      }
+   ],
+   "highlights":[
+
+   ]
+}
