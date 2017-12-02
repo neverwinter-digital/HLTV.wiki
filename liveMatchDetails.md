@@ -1,63 +1,110 @@
 ```json
-{ team1: { name: 'TyLoo', id: 4863 },
-  team2: { name: 'ViCi', id: 7606 },
-  date: 1512183600000,
-  format: 'Best of 3 (LAN)',
-  additionalInfo: '* Semi-final.  Chinese Stream: douyu.com/828468',
-  event: { name: 'CS:GO Super League 2017 Finals', id: 3394 },
-  maps: 
-   [ { name: 'inf',
-       result: '6:16 (3:12; 3:4)',
-       first_left: 't',
-       t_first: '3',
-       ct_first: '12',
-       t_second: '4',
-       ct_second: '3' },
-     { name: 'cbl',
-       result: '',
-       first_left: undefined,
-       t_first: '',
-       ct_first: '',
-       t_second: '',
-       ct_second: '' },
-     { name: 'trn',
-       result: '',
-       first_left: undefined,
-       t_first: '',
-       ct_first: '',
-       t_second: '',
-       ct_second: '' } ],
-  players: 
-   { team1: 
-      [ { name: 'somebody', id: 8605 },
-        { name: 'Mo', id: 5187 },
-        { name: 'DD', id: 7026 },
-        { name: 'BnTeT', id: 7131 },
-        { name: 'Monster', id: 12365 } ],
-     team2: 
-      [ { name: 'advent', id: 8600 },
-        { name: 'zhokiNg', id: 8601 },
-        { name: 'aumaN', id: 8604 },
-        { name: 'Freeman', id: 10774 },
-        { name: 'Savage', id: 180 } ] },
-  streams: 
-   [ { name: 'UCC Studio 4',
-       link: 'https://player.twitch.tv/?channel=uccstudio4',
-       viewers: 1328 } ],
-  live: true,
-  title: undefined,
-  hasScorebot: true,
-  highlightedPlayer: { name: 'Freeman', id: 10774 },
-  vetoes: 
-   [ { team: { name: 'TyLoo', id: 4863 },
-       map: 'nuke',
-       type: 'removed' },
-     { team: { name: 'ViCi', id: 7606 }, map: 'cch', type: 'removed' },
-     { team: { name: 'TyLoo', id: 4863 }, map: 'inf', type: 'picked' },
-     { team: { name: 'ViCi', id: 7606 }, map: 'cbl', type: 'picked' },
-     { team: { name: 'TyLoo', id: 4863 },
-       map: 'ovp',
-       type: 'removed' },
-     { team: { name: 'ViCi', id: 7606 }, map: 'mrg', type: 'removed' } ],
-  highlights: [] }
+{
+   "team1":{
+      "name":"Ghost",
+      "id":7801
+   },
+   "team2":{
+      "name":"SoaR",
+      "id":8384
+   },
+   "date":1512189900000,
+   "format":"Best of 3",
+   "additionalInfo":"* Quarter-final",
+   "event":{
+      "name":"CyberPowerPC Extreme Gaming Series Winter 2017",
+      "id":3391
+   },
+   "maps":[
+      {
+         "name":"tba",
+         "result":"",
+         "t_first":"",
+         "ct_first":"",
+         "t_second":"",
+         "ct_second":""
+      },
+      {
+         "name":"tba",
+         "result":"",
+         "t_first":"",
+         "ct_first":"",
+         "t_second":"",
+         "ct_second":""
+      },
+      {
+         "name":"tba",
+         "result":"",
+         "t_first":"",
+         "ct_first":"",
+         "t_second":"",
+         "ct_second":""
+      }
+   ],
+   "players":{
+      "team1":[
+         {
+            "name":"seb",
+            "id":3886
+         },
+         {
+            "name":"CONNOR93",
+            "id":9660
+         },
+         {
+            "name":"Wardell",
+            "id":11264
+         },
+         {
+            "name":"floppy",
+            "id":12713
+         },
+         {
+            "name":"horvy",
+            "id":11332
+         }
+      ],
+      "team2":[
+         {
+            "name":"Snakes",
+            "id":13229
+         },
+         {
+            "name":"Grim",
+            "id":13578
+         },
+         {
+            "name":"Voltage",
+            "id":13228
+         },
+         {
+            "name":"xCeeD",
+            "id":13182
+         },
+         {
+            "name":"mCe",
+            "id":10374
+         }
+      ]
+   },
+   "streams":[
+      {
+         "name":"CyberPowerGaming",
+         "link":"https://player.twitch.tv/?channel=cyberpowergaming",
+         "viewers":3719
+      }
+   ],
+   "live":true,
+   "hasScorebot":true,
+   "highlightedPlayer":{
+      "name":"Grim",
+      "id":13578
+   },
+   "vetoes":[
+
+   ],
+   "highlights":[
+
+   ]
+}
 ```
