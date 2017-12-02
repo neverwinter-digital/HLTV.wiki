@@ -1,134 +1,137 @@
 ```json
 {
    "team1":{
-      "name":"Virtual Genesis",
-      "id":8205
+      "name":"Ghost",
+      "id":7801
    },
    "team2":{
-      "name":"Karnal",
-      "id":8599
+      "name":"SoaR",
+      "id":8384
    },
-   "date":1512186600000,
-   "format":"Best of 1 (LAN)",
-   "additionalInfo":"* Group B",
+   "date":1512189900000,
+   "format":"Best of 3",
+   "additionalInfo":"* Quarter-final",
    "event":{
-      "name":"WESG 2017 Malaysia LAN",
-      "id":3351
+      "name":"CyberPowerPC Extreme Gaming Series Winter 2017",
+      "id":3391
    },
    "maps":[
       {
-         "name":"cbl",
-         "result":"11:16 (2:13; 9:3)",
-         "first_left":"ct",
-         "t_first":"13",
-         "ct_first":"2",
-         "t_second":"9",
-         "ct_second":"3"
+         "name":"trn",
+         "result":"",
+         "t_first":"",
+         "ct_first":"",
+         "t_second":"",
+         "ct_second":""
+      },
+      {
+         "name":"nuke",
+         "result":"",
+         "t_first":"",
+         "ct_first":"",
+         "t_second":"",
+         "ct_second":""
+      },
+      {
+         "name":"ovp",
+         "result":"",
+         "t_first":"",
+         "ct_first":"",
+         "t_second":"",
+         "ct_second":""
       }
    ],
    "players":{
       "team1":[
          {
-            "name":"risk",
-            "id":14906
+            "name":"seb",
+            "id":3886
          },
          {
-            "name":"Max",
-            "id":15535
+            "name":"CONNOR93",
+            "id":9660
          },
          {
-            "name":"formlesS",
-            "id":15932
+            "name":"Wardell",
+            "id":11264
          },
          {
-            "name":"Taymore",
-            "id":14905
+            "name":"floppy",
+            "id":12713
          },
          {
-            "name":"Castle",
-            "id":11811
+            "name":"horvy",
+            "id":11332
          }
       ],
       "team2":[
          {
-            "name":"ronne",
-            "id":4133
+            "name":"Snakes",
+            "id":13229
          },
          {
-            "name":"ims",
-            "id":8948
+            "name":"Grim",
+            "id":13578
          },
          {
-            "name":"seqmyztery",
-            "id":15931
+            "name":"Voltage",
+            "id":13228
          },
          {
-            "name":"Subbey",
-            "id":15269
+            "name":"xCeeD",
+            "id":13182
          },
          {
-            "name":"hiqa1",
-            "id":15930
+            "name":"mCe",
+            "id":10374
          }
       ]
    },
    "streams":[
-
+      {
+         "name":"CyberPowerGaming",
+         "link":"https://player.twitch.tv/?channel=cyberpowergaming",
+         "viewers":4297
+      }
    ],
    "live":true,
    "hasScorebot":true,
    "highlightedPlayer":{
-      "name":"hiqa1",
-      "id":15930
+      "name":"Grim",
+      "id":13578
    },
    "vetoes":[
       {
          "team":{
-            "name":"Karnal",
-            "id":8599
-         },
-         "map":"mrg",
-         "type":"removed"
-      },
-      {
-         "team":{
-            "name":"Virtual Genesis",
-            "id":8205
-         },
-         "map":"nuke",
-         "type":"removed"
-      },
-      {
-         "team":{
-            "name":"Karnal",
-            "id":8599
-         },
-         "map":"inf",
-         "type":"removed"
-      },
-      {
-         "team":{
-            "name":"Virtual Genesis",
-            "id":8205
+            "name":"Ghost",
+            "id":7801
          },
          "map":"cch",
          "type":"removed"
       },
       {
          "team":{
-            "name":"Karnal",
-            "id":8599
+            "name":"SoaR",
+            "id":8384
          },
-         "map":"trn",
+         "map":"cbl",
          "type":"removed"
       },
       {
          "team":{
-            "name":"Virtual Genesis",
-            "id":8205
+            "name":"Ghost",
+            "id":7801
          },
-         "map":"ovp",
-         "type":"removed"
+         "map":"trn",
+         "type":"picked"
+      },
+      {
+         "team":{
+            "name":"SoaR",
+            "id":8384
+         },
+         "map":"nuke",
+         "type":"picked"
       }
    ],
    "highlights":[
